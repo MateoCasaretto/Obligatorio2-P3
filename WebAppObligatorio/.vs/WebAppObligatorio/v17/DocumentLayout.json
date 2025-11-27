@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\WebAppObligatorio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{740E63D6-B18E-4936-BB92-7E91FEBC9EEE}|WebAppObligatorio\\WebAppObligatorio.csproj|c:\\users\\mcasa\\desktop\\obligatorio final\\oblogatorio v0\\webappobligatorio\\webappobligatorio\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{740E63D6-B18E-4936-BB92-7E91FEBC9EEE}|WebAppObligatorio\\WebAppObligatorio.csproj|solutionrelative:webappobligatorio\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ObligatorioDb/True/SqlTable/dbo.Usuarios.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740E63D6-B18E-4936-BB92-7E91FEBC9EEE}|WebAppObligatorio\\WebAppObligatorio.csproj|c:\\users\\mcasa\\desktop\\obligatorio final\\oblogatorio v0\\webappobligatorio\\webappobligatorio\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740E63D6-B18E-4936-BB92-7E91FEBC9EEE}|WebAppObligatorio\\WebAppObligatorio.csproj|solutionrelative:webappobligatorio\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740E63D6-B18E-4936-BB92-7E91FEBC9EEE}|WebAppObligatorio\\WebAppObligatorio.csproj|c:\\users\\mcasa\\desktop\\obligatorio final\\oblogatorio v0\\webappobligatorio\\webappobligatorio\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740E63D6-B18E-4936-BB92-7E91FEBC9EEE}|WebAppObligatorio\\WebAppObligatorio.csproj|solutionrelative:webappobligatorio\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{740E63D6-B18E-4936-BB92-7E91FEBC9EEE}|WebAppObligatorio\\WebAppObligatorio.csproj|c:\\users\\mcasa\\desktop\\obligatorio final\\oblogatorio v0\\webappobligatorio\\webappobligatorio\\filters\\logueadofilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{740E63D6-B18E-4936-BB92-7E91FEBC9EEE}|WebAppObligatorio\\WebAppObligatorio.csproj|solutionrelative:webappobligatorio\\filters\\logueadofilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1469,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LogueadoFilter.cs",
+              "DocumentMoniker": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\WebAppObligatorio\\WebAppObligatorio\\Filters\\LogueadoFilter.cs",
+              "RelativeDocumentMoniker": "WebAppObligatorio\\Filters\\LogueadoFilter.cs",
+              "ToolTip": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\WebAppObligatorio\\WebAppObligatorio\\Filters\\LogueadoFilter.cs",
+              "RelativeToolTip": "WebAppObligatorio\\Filters\\LogueadoFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T00:24:41.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\WebAppObligatorio\\WebAppObligatorio\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "WebAppObligatorio\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\WebAppObligatorio\\WebAppObligatorio\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "WebAppObligatorio\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAcwEsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T00:23:51.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\WebAppObligatorio\\WebAppObligatorio\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebAppObligatorio\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\WebAppObligatorio\\WebAppObligatorio\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebAppObligatorio\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T00:15:49.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "dbo.Usuarios [Datos]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/ObligatorioDb/True/SqlTable/dbo.Usuarios.sql",
+              "ToolTip": "dbo.Usuarios [Datos]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-11-26T00:02:46.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\WebAppObligatorio\\WebAppObligatorio\\appsettings.json",
+              "RelativeDocumentMoniker": "WebAppObligatorio\\appsettings.json",
+              "ToolTip": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\WebAppObligatorio\\WebAppObligatorio\\appsettings.json",
+              "RelativeToolTip": "WebAppObligatorio\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-25T23:31:29.707Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

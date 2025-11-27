@@ -1,0 +1,87 @@
+﻿@model IEnumerable<Obligatorio.LogicaAplicacion.DTOs.PagoDTO>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="CreateUnico">Crear pago unico</a>
+</p>
+<p>
+    <a asp-action="CreateRecurrente">Crear pago recurrente</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.metodoPago)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Description)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.gastoId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.usuarioId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.FechaDePago)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Desde)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Hasta)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.tipo)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.MontoPago)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.MontoRestanteAPagar)
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Id</td>
+                <td>@item.metodoPago</td>
+                <td>@item.Description</td>
+                <td>@item.Gasto.Id</td>
+                <td>@item.usuarioId</td>
+                
+
+                @if (item.tipo == "Unico")
+                {
+                    <td>@item.FechaDePago</td>
+                    <td>-</td>
+                    <td>-</td>
+                    <td>@item.tipo</td>
+                    <td>@item.MontoPago</td>
+                    <td>@item.MontoRestanteAPagar</td>
+
+                }
+                else if (item.tipo == "Recurrente")
+                {
+                    <td>-</td>
+                    <td>@item.Desde</td>
+                    <td>@item.Hasta</td>
+                    <td>@item.tipo</td>
+                    <td>@item.MontoPago</td>
+                    <td>@item.MontoRestanteAPagar</td>
+                }
+                
+            </tr>
+        }
+    </tbody>
+</table>

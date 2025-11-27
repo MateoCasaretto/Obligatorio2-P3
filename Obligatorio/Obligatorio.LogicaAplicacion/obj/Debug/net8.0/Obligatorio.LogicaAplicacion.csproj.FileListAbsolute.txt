@@ -1,0 +1,68 @@
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.deps.json
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.pdb
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\AccessDataLogic.dll
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.dll
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\AccessDataLogic.pdb
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.pdb
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.csproj.AssemblyReference.cache
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.AssemblyInfoInputs.cache
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.AssemblyInfo.cs
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.csproj.CoreCompileInputs.cache
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligato.BA644F37.Up2Date
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\refint\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.pdb
+C:\Users\mcasa\Desktop\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\ref\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.deps.json
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.pdb
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\AccessDataLogic.dll
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.dll
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\AccessDataLogic.pdb
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.pdb
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.csproj.AssemblyReference.cache
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.AssemblyInfoInputs.cache
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.AssemblyInfo.cs
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.csproj.CoreCompileInputs.cache
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligato.BA644F37.Up2Date
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\refint\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.pdb
+C:\Users\mcasa\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\ref\Obligatorio.LogicaAplicacion.dll
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.deps.json
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.dll
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.pdb
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\AccessDataLogic.dll
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.dll
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\AccessDataLogic.pdb
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.pdb
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.csproj.AssemblyReference.cache
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.AssemblyInfoInputs.cache
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.AssemblyInfo.cs
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.csproj.CoreCompileInputs.cache
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligato.BA644F37.Up2Date
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.dll
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\refint\Obligatorio.LogicaAplicacion.dll
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.pdb
+C:\Users\juanmanuelaguiar\Desktop\Oblogatorio V1\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\ref\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.deps.json
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.LogicaAplicacion.pdb
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\AccessDataLogic.dll
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.dll
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\AccessDataLogic.pdb
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\bin\Debug\net8.0\Obligatorio.pdb
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.csproj.AssemblyReference.cache
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.AssemblyInfoInputs.cache
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.AssemblyInfo.cs
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.csproj.CoreCompileInputs.cache
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligato.BA644F37.Up2Date
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\refint\Obligatorio.LogicaAplicacion.dll
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\Obligatorio.LogicaAplicacion.pdb
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio.LogicaAplicacion\obj\Debug\net8.0\ref\Obligatorio.LogicaAplicacion.dll

@@ -1,0 +1,77 @@
+﻿@using WebAppObligatorio.DTOs
+@model WebAppObligatorio.DTOs.PagoDTO
+
+
+@{
+    ViewData["Title"] = "CreateRecurrente";
+}
+
+<h1>Crear pago recurrente</h1>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="CreateRecurrente">
+            <input type="hidden" name="tipo" value="Recurrente"/>
+
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label for="metodoPago">Método de Pago</label>
+                <select id="metodoPago" name="metodoPago" class="form-control">
+                    <option value="0">Credito</option>
+                    <option value="1">Efectivo</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="gastoId">Seleccione gasto</label>
+                <select id="gastoId" name="gastoId" class="form-control">
+                    @foreach (GastoDTO gasto in ViewBag.Gastos)
+                    {
+                        <option value="@gasto.Id">@gasto.Name</option>
+                    }
+
+                </select>
+            </div>
+            <div class="form-group">
+                <label asp-for="Description" class="control-label"></label>
+                <input asp-for="Description" class="form-control" />
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Desde" class="control-label"></label>
+                <input asp-for="Desde" type="date" class="form-control" />
+                <span asp-validation-for="Desde" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="Hasta" class="control-label"></label>
+                <input asp-for="Hasta" type="date" class="form-control" />
+                <span asp-validation-for="Hasta" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="MontoPago" class="control-label"></label>
+                <input asp-for="MontoPago" class="form-control" />
+                <span asp-validation-for="MontoPago" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+@if (!string.IsNullOrEmpty(ViewBag.Mensaje))
+{
+    <div class="alert alert-success">
+        @ViewBag.Mensaje
+    </div>
+}
+
+

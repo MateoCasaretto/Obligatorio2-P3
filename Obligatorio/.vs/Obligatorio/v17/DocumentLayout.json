@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B99C18A5-1116-42C3-A64B-4FD6BAA86CAE}|Obligatorio.WebApi\\Obligatorio.WebApi.csproj|c:\\users\\mcasa\\desktop\\obligatorio final\\oblogatorio v0\\obligatorio\\obligatorio.webapi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99C18A5-1116-42C3-A64B-4FD6BAA86CAE}|Obligatorio.WebApi\\Obligatorio.WebApi.csproj|solutionrelative:obligatorio.webapi\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99C18A5-1116-42C3-A64B-4FD6BAA86CAE}|Obligatorio.WebApi\\Obligatorio.WebApi.csproj|c:\\users\\mcasa\\desktop\\obligatorio final\\oblogatorio v0\\obligatorio\\obligatorio.webapi\\controllers\\regsitrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99C18A5-1116-42C3-A64B-4FD6BAA86CAE}|Obligatorio.WebApi\\Obligatorio.WebApi.csproj|solutionrelative:obligatorio.webapi\\controllers\\regsitrocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99C18A5-1116-42C3-A64B-4FD6BAA86CAE}|Obligatorio.WebApi\\Obligatorio.WebApi.csproj|c:\\users\\mcasa\\desktop\\obligatorio final\\oblogatorio v0\\obligatorio\\obligatorio.webapi\\controllers\\gastocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99C18A5-1116-42C3-A64B-4FD6BAA86CAE}|Obligatorio.WebApi\\Obligatorio.WebApi.csproj|solutionrelative:obligatorio.webapi\\controllers\\gastocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99C18A5-1116-42C3-A64B-4FD6BAA86CAE}|Obligatorio.WebApi\\Obligatorio.WebApi.csproj|c:\\users\\mcasa\\desktop\\obligatorio final\\oblogatorio v0\\obligatorio\\obligatorio.webapi\\controllers\\equipocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99C18A5-1116-42C3-A64B-4FD6BAA86CAE}|Obligatorio.WebApi\\Obligatorio.WebApi.csproj|solutionrelative:obligatorio.webapi\\controllers\\equipocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B99C18A5-1116-42C3-A64B-4FD6BAA86CAE}|Obligatorio.WebApi\\Obligatorio.WebApi.csproj|c:\\users\\mcasa\\desktop\\obligatorio final\\oblogatorio v0\\obligatorio\\obligatorio.webapi\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B99C18A5-1116-42C3-A64B-4FD6BAA86CAE}|Obligatorio.WebApi\\Obligatorio.WebApi.csproj|solutionrelative:obligatorio.webapi\\controllers\\pagocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 1576,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio.WebApi\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "Obligatorio.WebApi\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio.WebApi\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "Obligatorio.WebApi\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAwwD0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:37:39.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegsitroController.cs",
+              "DocumentMoniker": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio.WebApi\\Controllers\\RegsitroController.cs",
+              "RelativeDocumentMoniker": "Obligatorio.WebApi\\Controllers\\RegsitroController.cs",
+              "ToolTip": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio.WebApi\\Controllers\\RegsitroController.cs",
+              "RelativeToolTip": "Obligatorio.WebApi\\Controllers\\RegsitroController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:36:18.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GastoController.cs",
+              "DocumentMoniker": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio.WebApi\\Controllers\\GastoController.cs",
+              "RelativeDocumentMoniker": "Obligatorio.WebApi\\Controllers\\GastoController.cs",
+              "ToolTip": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio.WebApi\\Controllers\\GastoController.cs",
+              "RelativeToolTip": "Obligatorio.WebApi\\Controllers\\GastoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:35:18.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EquipoController.cs",
+              "DocumentMoniker": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio.WebApi\\Controllers\\EquipoController.cs",
+              "RelativeDocumentMoniker": "Obligatorio.WebApi\\Controllers\\EquipoController.cs",
+              "ToolTip": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio.WebApi\\Controllers\\EquipoController.cs",
+              "RelativeToolTip": "Obligatorio.WebApi\\Controllers\\EquipoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:33:07.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PagoController.cs",
+              "DocumentMoniker": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio.WebApi\\Controllers\\PagoController.cs",
+              "RelativeDocumentMoniker": "Obligatorio.WebApi\\Controllers\\PagoController.cs",
+              "ToolTip": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio.WebApi\\Controllers\\PagoController.cs",
+              "RelativeToolTip": "Obligatorio.WebApi\\Controllers\\PagoController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T01:17:29.259Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

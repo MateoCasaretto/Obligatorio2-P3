@@ -1,0 +1,8 @@
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\WebAppObligatorio\WebAppObligatorio\obj\Release\net8.0\PubTmp\Out\WebAppObligatorio.exe
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\WebAppObligatorio\WebAppObligatorio\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\WebAppObligatorio\WebAppObligatorio\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\WebAppObligatorio\WebAppObligatorio\obj\Release\net8.0\PubTmp\Out\WebAppObligatorio.dll
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\WebAppObligatorio\WebAppObligatorio\obj\Release\net8.0\PubTmp\Out\WebAppObligatorio.deps.json
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\WebAppObligatorio\WebAppObligatorio\obj\Release\net8.0\PubTmp\Out\WebAppObligatorio.runtimeconfig.json
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\WebAppObligatorio\WebAppObligatorio\obj\Release\net8.0\PubTmp\Out\WebAppObligatorio.pdb
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\WebAppObligatorio\WebAppObligatorio\obj\Release\net8.0\PubTmp\Out\Newtonsoft.Json.dll

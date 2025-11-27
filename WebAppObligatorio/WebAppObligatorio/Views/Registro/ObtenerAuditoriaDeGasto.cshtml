@@ -1,0 +1,43 @@
+﻿@using WebAppObligatorio.DTOs
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+
+<form asp-action="ObtenerAuditoriaDeGasto" method="post">
+    <select name="id" class="form-select">
+        @foreach (GastoDTO g in Model)
+        {
+            <option value="@g.Id">@g.Name - @g.Id</option>
+        }
+    </select>
+
+    <button type="submit" class="btn btn-primary">Mostrar auditoria</button>
+</form>
+
+@if (ViewBag.Auditoria != null)
+{
+    <h3>Registros de Auditoría</h3>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Acción</th>
+                <th>Fecha</th>
+                <th>Usuario</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (RegistroDTO r in ViewBag.Auditoria)
+            {
+                <tr>
+                    <td>@r.Accion</td>
+                    <td>@r.Fecha</td>
+                    <td>@r.UsuarioDTO.Nombre</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}else{
+    <h1>NO HAY AUDITORIA PARA MOSTRAR DE ESTE GASTO</h1>
+}

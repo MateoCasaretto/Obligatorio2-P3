@@ -1,0 +1,105 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = ObligatorioWebApp
+build_property.RootNamespace = ObligatorioWebApp
+build_property.ProjectDir = C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\ObligatorioWebApp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\ObligatorioWebApp
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Gasto/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdG9cQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Gasto/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdG9cRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Gasto/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdG9cRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Gasto/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdG9cRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Gasto/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcR2FzdG9cSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Pago/CreateRecurrente.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1xDcmVhdGVSZWN1cnJlbnRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Pago/CreateUnico.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1xDcmVhdGVVbmljby5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Pago/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Pago/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Pago/ObtenerUsuariosPorMontoDado.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1xPYnRlbmVyVXN1YXJpb3NQb3JNb250b0RhZG8uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Pago/VerPagosEntreFechas.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGFnb1xWZXJQYWdvc0VudHJlRmVjaGFzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Usuario/CreateUsuario.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xDcmVhdGVVc3VhcmlvLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Usuario/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVXN1YXJpb1xMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/mcasa/Desktop/Obligatorio FINAL/Oblogatorio V0/Obligatorio/ObligatorioWebApp/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-51tgk0xhc3

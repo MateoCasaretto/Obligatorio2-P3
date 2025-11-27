@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "DXEUT4MYVIw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mcasa\\Desktop\\Obligatorio FINAL\\Oblogatorio V0\\Obligatorio\\Obligatorio\\Obligatorio.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mcasa\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\8.0.19\\microsoft.entityframeworkcore.abstractions.8.0.19.nupkg.sha512"
+  ],
+  "logs": []
+}

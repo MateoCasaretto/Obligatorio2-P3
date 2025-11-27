@@ -1,0 +1,17 @@
+﻿
+@{
+    ViewData["Title"] = "Index";
+}
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+
+<h1>Bienvenido, @Context.Session.GetString("nombre")</h1>
+
+<h4>Tu rol: @Context.Session.GetString("rol").ToString()</h4>
+
+<h1>Obligatorio de Aguiar y Casaretto</h1>
+
+

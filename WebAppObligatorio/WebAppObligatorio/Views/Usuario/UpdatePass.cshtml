@@ -1,0 +1,23 @@
+﻿@using WebAppObligatorio.DTOs
+<form asp-action="UpdatePass" asp-controller="Usuario" method="post" class="mt-4">
+
+    <div class="form-group">
+        <label for="usuarioSelect">Seleccione un usuario:</label>
+        <select id="usuarioSelect" name="id" class="form-control" required>
+            <option value="">-- Seleccione un usuario --</option>
+            @foreach (UsuarioDTO u in ViewBag.Usuarios)
+            {
+                <option value="@u.Id">@u.Nombre - @u.Id</option>
+            }
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-warning mt-3">
+        Resetear contraseña
+    </button>
+</form>
+
+@if (ViewBag.Mensaje != null)
+{
+    <div>@ViewBag.Mensaje</div>
+}

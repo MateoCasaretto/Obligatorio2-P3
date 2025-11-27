@@ -1,0 +1,66 @@
+﻿@using Obligatorio.LogicaAplicacion.DTOs
+@model IEnumerable<Obligatorio.LogicaAplicacion.DTOs.UsuarioDTO>
+
+@{
+    ViewData["Title"] = "ObtenerUsuariosPorMontoDado";
+}
+
+<h1>Obtener Usuarios Por monto dado</h1>
+
+@if (ViewBag.Error != null)
+{
+    <div class="alert alert-danger">@ViewBag.Error</div>
+}
+
+
+<form asp-action="ObtenerUsuariosPorMontoDado" method="post" class="mb-4">
+    <div class="form-group">
+        <label for="monto">Monto</label>
+        <input type="number" id="monto" name="monto" class="form-control" required />
+    </div>
+    <button type="submit" class="btn btn-primary mt-2">Buscar</button>
+</form>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Id)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Nombre)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Apellido)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Contrasena)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Rol)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(modelItem => item.Id)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Nombre)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Apellido)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Contrasena)
+            </td>
+            <td>
+                @Html.DisplayFor(modelItem => item.Rol)
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

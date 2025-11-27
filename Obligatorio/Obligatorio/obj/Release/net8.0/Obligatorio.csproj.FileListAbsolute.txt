@@ -1,0 +1,12 @@
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\bin\Release\net8.0\Obligatorio.deps.json
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\bin\Release\net8.0\Obligatorio.dll
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\bin\Release\net8.0\Obligatorio.pdb
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\obj\Release\net8.0\Obligatorio.csproj.AssemblyReference.cache
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\obj\Release\net8.0\Obligatorio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\obj\Release\net8.0\Obligatorio.AssemblyInfoInputs.cache
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\obj\Release\net8.0\Obligatorio.AssemblyInfo.cs
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\obj\Release\net8.0\Obligatorio.csproj.CoreCompileInputs.cache
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\obj\Release\net8.0\Obligatorio.dll
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\obj\Release\net8.0\refint\Obligatorio.dll
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\obj\Release\net8.0\Obligatorio.pdb
+C:\Users\mcasa\Desktop\Obligatorio FINAL\Oblogatorio V0\Obligatorio\Obligatorio\obj\Release\net8.0\ref\Obligatorio.dll

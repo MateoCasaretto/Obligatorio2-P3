@@ -1,0 +1,50 @@
+﻿@model Obligatorio.LogicaAplicacion.DTOs.PagoDTO
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+
+<div>
+    <h4>Pago</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Id)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Id)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.tipo)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.tipo)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.metodoPago)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.metodoPago)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Description)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Description)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.gastoId)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.gastoId)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.usuarioId)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.usuarioId)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.FechaDePago)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.FechaDePago)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Desde)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Desde)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.Hasta)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.Hasta)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.MontoPago)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.MontoPago)</dd>
+
+        <dt class="col-sm-3">@Html.DisplayNameFor(model => model.MontoRestanteAPagar)</dt>
+        <dd class="col-sm-9">@Html.DisplayFor(model => model.MontoRestanteAPagar)</dd>
+    </dl>
+</div>
+<div>
+    @Html.ActionLink("Edit", "Edit", new { /* id = Model.PrimaryKey */ }) |
+    <a asp-action="Index">Back to List</a>
+</div>
